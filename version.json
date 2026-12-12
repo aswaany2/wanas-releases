@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.6.8.apk", "changelogAr": "إصلاح الرد على مكالمات الصوت والفيديو.", "changelogEn": "Fixed answering voice and video calls.", "mandatory": false, "versionCode": 20, "versionName": "0.6.8"}
+{"apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.6.9.apk", "changelogAr": "إصلاح فيديو الطرف الآخر وصدى الرنين داخل المكالمة.", "changelogEn": "Fixed remote video and ringing echo during calls.", "mandatory": false, "versionCode": 21, "versionName": "0.6.9"}
