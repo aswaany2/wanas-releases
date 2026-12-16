@@ -1,1 +1,10 @@
-{"versionCode": 40, "versionName": "0.7.18", "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.18.apk", "sizeBytes": 30233188, "sha256": "3390fbd6430763872c385f59cc4618dca3fab5502dc2e6f913c4171953dddb44", "changelogAr": "الأمان: حظر وإبلاغ وقفل التطبيق بالبصمة أو الرقم السري.", "changelogEn": "Safety: block, report, and app lock with fingerprint or PIN.", "mandatory": true}
+{
+  "versionCode": 41,
+  "versionName": "0.7.19",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.19.apk",
+  "changelogAr": "تنسيق محادثات بروح واتساب وهوية ونّس النوبية: فقاعات بذيل، فواصل تاريخ، علامات داخل الفقاعة، قائمة محادثات أوضح، وخلفية رملية بنقشة نوبية خفيفة.",
+  "changelogEn": "WhatsApp-style chat formatting with Wanas Nubian identity: tailed bubbles, date separators, in-bubble ticks, clearer chat list, sand background with subtle Nubian pattern.",
+  "mandatory": true,
+  "sizeBytes": 30249972,
+  "sha256": "167ff9b14d233bc95ba503fa1fba2d3c3b78f98cb10360c88e07d98276808fce"
+}
