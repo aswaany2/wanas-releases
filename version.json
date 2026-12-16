@@ -1,10 +1,10 @@
 {
-  "versionCode": 50,
-  "versionName": "0.7.28",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.28.apk",
-  "changelogAr": "إصلاح تعيين الصورة الشخصية وصور المحادثة والحالة، بما فيها صور HEIC من المعرض.",
-  "changelogEn": "Fix profile, chat and status photo processing, including HEIC gallery photos.",
+  "versionCode": 51,
+  "versionName": "0.7.29",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.29.apk",
+  "changelogAr": "رابط التنزيل بقى في كل رسائل الدعوة، وإصلاح فصل البرنامج عند فتح المكالمة الجماعية.",
+  "changelogEn": "Download link now in every invite message, and group call picker crash fixed.",
   "mandatory": true,
-  "sizeBytes": 30412720,
-  "sha256": "1a38ee3390979992bf91ae5f4e5d281d0853768a5a00ba9a039a3937c24b6f1d"
+  "sizeBytes": 30412132,
+  "sha256": "4bc0edb63280f674d7942e25554d6f1571d2280198b71fa99fc5bfc4f642f873"
 }
