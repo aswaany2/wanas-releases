@@ -1,10 +1,10 @@
 {
-  "versionCode": 45,
-  "versionName": "0.7.23",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.23.apk",
-  "changelogAr": "سرعات تشغيل للرسائل الصوتية 1.5 و2 ضعف، وترجمة فورية لأي رسالة بالضغط المطول.",
-  "changelogEn": "Voice message playback speeds 1.5x and 2x, plus instant translation of any message via long-press.",
+  "versionCode": 46,
+  "versionName": "0.7.24",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.24.apk",
+  "changelogAr": "مكالمات أخف على الشبكات الضعيفة: جودة تلقائية تنخفض وترتفع مع الشبكة، ووضع توفير بيانات داخل المكالمة.",
+  "changelogEn": "Lighter calls on weak networks: adaptive quality that steps down and up with the network, plus in-call data saver.",
   "mandatory": true,
-  "sizeBytes": 30345740,
-  "sha256": "ba54b3b5471966ab7ad468b65d0edf2fa8de3b92dcf65d77bce95db99d5b4800"
+  "sizeBytes": 30365996,
+  "sha256": "46d34fcf11ddc2a7606c77ef60cf33836463d761dec2e6ffc5b972ee16b8f0e0"
 }
