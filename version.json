@@ -1,10 +1,10 @@
 {
-  "versionCode": 55,
-  "versionName": "0.7.33",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.33.apk",
-  "changelogAr": "طلبات صداقة بقبول ورفض، بحث سلس تلقائي، تمرير بين الشاشات باليد، وتحديث البرنامج أعلى الإعدادات.",
-  "changelogEn": "Friend requests with accept/reject, smooth auto search, swipe between tabs, update card on top of Settings.",
+  "versionCode": 56,
+  "versionName": "0.7.34",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.34.apk",
+  "changelogAr": "مجموعات دراسية بروابط دعوة للمدرسين والطلاب، وضع إعلانات فقط، وانضمام برابط أو كود.",
+  "changelogEn": "Study groups with invite links for teachers and students, announcements-only mode, join by link or code.",
   "mandatory": true,
-  "sizeBytes": 30495368,
-  "sha256": "77a82943b9c4671e0b8a53380420a8db61c00059d76514b3c1a6fa14ae0bb61d"
+  "sizeBytes": 30544852,
+  "sha256": "1c88b04bf36fca68b3059db60aba864a7c567a45275a2db3111670abc09336e7"
 }
