@@ -1,10 +1,10 @@
 {
-  "versionCode": 46,
-  "versionName": "0.7.24",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.24.apk",
-  "changelogAr": "مكالمات أخف على الشبكات الضعيفة: جودة تلقائية تنخفض وترتفع مع الشبكة، ووضع توفير بيانات داخل المكالمة.",
-  "changelogEn": "Lighter calls on weak networks: adaptive quality that steps down and up with the network, plus in-call data saver.",
+  "versionCode": 47,
+  "versionName": "0.7.25",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.25.apk",
+  "changelogAr": "إصلاح اتصال المكالمات على الشبكات اللي بتحجب UDP: بدائل TCP وTLS لخادم الترحيل ومحاولة أخيرة عبر الترحيل فقط.",
+  "changelogEn": "Fix call connection on UDP-blocking networks: TCP/TLS TURN variants and a relay-only last-resort attempt.",
   "mandatory": true,
   "sizeBytes": 30365996,
-  "sha256": "46d34fcf11ddc2a7606c77ef60cf33836463d761dec2e6ffc5b972ee16b8f0e0"
+  "sha256": "4c8ad22e43058f4c3c50c1ef29479cef49715cfef27e9c26dcbe30ee7f77234a"
 }
