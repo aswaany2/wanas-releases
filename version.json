@@ -1,10 +1,10 @@
 {
-  "versionCode": 41,
-  "versionName": "0.7.19",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.19.apk",
-  "changelogAr": "تنسيق محادثات بروح واتساب وهوية ونّس النوبية: فقاعات بذيل، فواصل تاريخ، علامات داخل الفقاعة، قائمة محادثات أوضح، وخلفية رملية بنقشة نوبية خفيفة.",
-  "changelogEn": "WhatsApp-style chat formatting with Wanas Nubian identity: tailed bubbles, date separators, in-bubble ticks, clearer chat list, sand background with subtle Nubian pattern.",
+  "versionCode": 43,
+  "versionName": "0.7.21",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.21.apk",
+  "changelogAr": "إصلاح تثبيت التحديثات من داخل التطبيق بطريقة نظام أندرويد الرسمية، وإصلاح خطأ تحميل الحالات بعد الحظر، مع تنسيق محادثات بروح واتساب.",
+  "changelogEn": "Fix in-app update installation via Android PackageInstaller, fix status loading error after blocking, plus WhatsApp-style chat formatting.",
   "mandatory": true,
-  "sizeBytes": 30249972,
-  "sha256": "167ff9b14d233bc95ba503fa1fba2d3c3b78f98cb10360c88e07d98276808fce"
+  "sizeBytes": 30268020,
+  "sha256": "6b73560b5bc2897d84e766da5741c632a70df267a43cac31eec86f773f2cef72"
 }
