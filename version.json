@@ -1,10 +1,10 @@
 {
-  "versionCode": 56,
-  "versionName": "0.7.34",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.34.apk",
-  "changelogAr": "مجموعات دراسية بروابط دعوة للمدرسين والطلاب، وضع إعلانات فقط، وانضمام برابط أو كود.",
-  "changelogEn": "Study groups with invite links for teachers and students, announcements-only mode, join by link or code.",
+  "versionCode": 57,
+  "versionName": "0.7.35",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.35.apk",
+  "changelogAr": "التشفير التام للرسائل النصية الفردية بين الأجهزة المحدثة، مع رقم أمان للتحقق وتنبيه عند تغير المفتاح.",
+  "changelogEn": "End-to-end encryption for direct text messages between updated devices, with safety number and key-change warning.",
   "mandatory": true,
-  "sizeBytes": 30544852,
-  "sha256": "1c88b04bf36fca68b3059db60aba864a7c567a45275a2db3111670abc09336e7"
+  "sizeBytes": 30585020,
+  "sha256": "b5889759087656a068face17f16d762629c77ee8e6f55cbc4f82386dc9eae261"
 }
