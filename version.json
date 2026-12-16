@@ -1,10 +1,10 @@
 {
-  "versionCode": 47,
-  "versionName": "0.7.25",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.25.apk",
-  "changelogAr": "إصلاح اتصال المكالمات على الشبكات اللي بتحجب UDP: بدائل TCP وTLS لخادم الترحيل ومحاولة أخيرة عبر الترحيل فقط.",
-  "changelogEn": "Fix call connection on UDP-blocking networks: TCP/TLS TURN variants and a relay-only last-resort attempt.",
+  "versionCode": 48,
+  "versionName": "0.7.26",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.26.apk",
+  "changelogAr": "إضافة كصديق من داخل المحادثة، وظهور المحادثات الأخيرة في اختيار المكالمة الجماعية وإنشاء المجموعة.",
+  "changelogEn": "Add as friend from inside a chat, and recent chats now appear in group call and group creation pickers.",
   "mandatory": true,
-  "sizeBytes": 30365996,
-  "sha256": "4c8ad22e43058f4c3c50c1ef29479cef49715cfef27e9c26dcbe30ee7f77234a"
+  "sizeBytes": 30385604,
+  "sha256": "827f1dd6240bf546f79027fdfce2e4b1a5f5fc1afa3907c9f358b083111e1570"
 }
