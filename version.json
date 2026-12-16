@@ -1,10 +1,10 @@
 {
-  "versionCode": 54,
-  "versionName": "0.7.32",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.32.apk",
-  "changelogAr": "إصلاح الضغط المطول على الصور والملفات لفتح الإعجاب وإعادة التوجيه والمشاركة، مع زر خيارات ظاهر أعلى الوسائط.",
-  "changelogEn": "Fix long-press on images and files to open react, forward and share, with a visible options button on media.",
+  "versionCode": 55,
+  "versionName": "0.7.33",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.33.apk",
+  "changelogAr": "طلبات صداقة بقبول ورفض، بحث سلس تلقائي، تمرير بين الشاشات باليد، وتحديث البرنامج أعلى الإعدادات.",
+  "changelogEn": "Friend requests with accept/reject, smooth auto search, swipe between tabs, update card on top of Settings.",
   "mandatory": true,
-  "sizeBytes": 30474348,
-  "sha256": "a9f52076793ee05a7c81c19e912ef2431fcdfed822e22b9f42c1707b227bb77b"
+  "sizeBytes": 30495368,
+  "sha256": "77a82943b9c4671e0b8a53380420a8db61c00059d76514b3c1a6fa14ae0bb61d"
 }
