@@ -1,10 +1,10 @@
 {
-  "versionCode": 51,
-  "versionName": "0.7.29",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.29.apk",
-  "changelogAr": "رابط التنزيل بقى في كل رسائل الدعوة، وإصلاح فصل البرنامج عند فتح المكالمة الجماعية.",
-  "changelogEn": "Download link now in every invite message, and group call picker crash fixed.",
+  "versionCode": 52,
+  "versionName": "0.7.30",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.30.apk",
+  "changelogAr": "إكمال الهوية النوبية: نمط معينات خفيف في فقاعاتك، هالة شمس أسوان في المكالمة الصوتية، وأيقونة جديدة نيلي وذهبي.",
+  "changelogEn": "Complete Nubian identity: subtle diamond pattern in your bubbles, Aswan sun halo on voice calls, new Nile and gold icon.",
   "mandatory": true,
-  "sizeBytes": 30412132,
-  "sha256": "4bc0edb63280f674d7942e25554d6f1571d2280198b71fa99fc5bfc4f642f873"
+  "sizeBytes": 30431060,
+  "sha256": "cece3b7a4266f083659492b1e2fefb0c1e7c60d7431fdb746c2563e8bb7596ff"
 }
