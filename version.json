@@ -1,10 +1,10 @@
 {
-  "versionCode": 44,
-  "versionName": "0.7.22",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.22.apk",
-  "changelogAr": "نسخ احتياطي مشفر بكلمة سر للمحادثات وجهات الاتصال والإعدادات، واستعادة مع أرشيف قابل للقراءة داخل التطبيق.",
-  "changelogEn": "Password-encrypted backup of chats, contacts and settings, with restore and an in-app readable archive.",
+  "versionCode": 45,
+  "versionName": "0.7.23",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.23.apk",
+  "changelogAr": "سرعات تشغيل للرسائل الصوتية 1.5 و2 ضعف، وترجمة فورية لأي رسالة بالضغط المطول.",
+  "changelogEn": "Voice message playback speeds 1.5x and 2x, plus instant translation of any message via long-press.",
   "mandatory": true,
-  "sizeBytes": 30321784,
-  "sha256": "a6a1b94f55be4beee3612f759be888cb71413d97f1ee062d51efb7ebde2949f6"
+  "sizeBytes": 30345740,
+  "sha256": "ba54b3b5471966ab7ad468b65d0edf2fa8de3b92dcf65d77bce95db99d5b4800"
 }
