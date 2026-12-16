@@ -1,10 +1,10 @@
 {
-  "versionCode": 53,
-  "versionName": "0.7.31",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.31.apk",
-  "changelogAr": "تطوير المحادثات: رد وإعجاب وإعادة توجيه ومشاركة خارجية للصور والملفات، مشاركة الموقع، سحب للرد ونقر مزدوج للإعجاب.",
-  "changelogEn": "Chat upgrades: reply, react, forward and external share for media, location sharing, swipe to reply and double-tap to like.",
+  "versionCode": 54,
+  "versionName": "0.7.32",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.32.apk",
+  "changelogAr": "إصلاح الضغط المطول على الصور والملفات لفتح الإعجاب وإعادة التوجيه والمشاركة، مع زر خيارات ظاهر أعلى الوسائط.",
+  "changelogEn": "Fix long-press on images and files to open react, forward and share, with a visible options button on media.",
   "mandatory": true,
-  "sizeBytes": 30473880,
-  "sha256": "b03d335bd042979a46c55ba48d4b28cc0a7ce8ae913e8a2359cf150aabdd86c7"
+  "sizeBytes": 30474348,
+  "sha256": "a9f52076793ee05a7c81c19e912ef2431fcdfed822e22b9f42c1707b227bb77b"
 }
