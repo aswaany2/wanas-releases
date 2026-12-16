@@ -1,10 +1,10 @@
 {
-  "versionCode": 48,
-  "versionName": "0.7.26",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.26.apk",
-  "changelogAr": "إضافة كصديق من داخل المحادثة، وظهور المحادثات الأخيرة في اختيار المكالمة الجماعية وإنشاء المجموعة.",
-  "changelogEn": "Add as friend from inside a chat, and recent chats now appear in group call and group creation pickers.",
+  "versionCode": 49,
+  "versionName": "0.7.27",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.27.apk",
+  "changelogAr": "إصلاح تنسيق الأزرار والنصوص، الضغط على سجل المكالمات يفتح الملف، دعوة صديق برابط تنزيل، بانر تحديث جاهز، وتنبيه إكمال الملف الشخصي.",
+  "changelogEn": "Button/text formatting fixes, call history opens profile, invite friend with download link, update-ready banner, profile completion guidance.",
   "mandatory": true,
-  "sizeBytes": 30385604,
-  "sha256": "827f1dd6240bf546f79027fdfce2e4b1a5f5fc1afa3907c9f358b083111e1570"
+  "sizeBytes": 30412116,
+  "sha256": "87d8b735e67a5f94b4c2792926014a4d066076df523b663938d1c4dc6e669f25"
 }
