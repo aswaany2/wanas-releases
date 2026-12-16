@@ -1,10 +1,10 @@
 {
-  "versionCode": 49,
-  "versionName": "0.7.27",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.27.apk",
-  "changelogAr": "إصلاح تنسيق الأزرار والنصوص، الضغط على سجل المكالمات يفتح الملف، دعوة صديق برابط تنزيل، بانر تحديث جاهز، وتنبيه إكمال الملف الشخصي.",
-  "changelogEn": "Button/text formatting fixes, call history opens profile, invite friend with download link, update-ready banner, profile completion guidance.",
+  "versionCode": 50,
+  "versionName": "0.7.28",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.28.apk",
+  "changelogAr": "إصلاح تعيين الصورة الشخصية وصور المحادثة والحالة، بما فيها صور HEIC من المعرض.",
+  "changelogEn": "Fix profile, chat and status photo processing, including HEIC gallery photos.",
   "mandatory": true,
-  "sizeBytes": 30412116,
-  "sha256": "87d8b735e67a5f94b4c2792926014a4d066076df523b663938d1c4dc6e669f25"
+  "sizeBytes": 30412720,
+  "sha256": "1a38ee3390979992bf91ae5f4e5d281d0853768a5a00ba9a039a3937c24b6f1d"
 }
