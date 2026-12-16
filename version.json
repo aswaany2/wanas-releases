@@ -1,10 +1,10 @@
 {
-  "versionCode": 43,
-  "versionName": "0.7.21",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.21.apk",
-  "changelogAr": "إصلاح تثبيت التحديثات من داخل التطبيق بطريقة نظام أندرويد الرسمية، وإصلاح خطأ تحميل الحالات بعد الحظر، مع تنسيق محادثات بروح واتساب.",
-  "changelogEn": "Fix in-app update installation via Android PackageInstaller, fix status loading error after blocking, plus WhatsApp-style chat formatting.",
+  "versionCode": 44,
+  "versionName": "0.7.22",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.22.apk",
+  "changelogAr": "نسخ احتياطي مشفر بكلمة سر للمحادثات وجهات الاتصال والإعدادات، واستعادة مع أرشيف قابل للقراءة داخل التطبيق.",
+  "changelogEn": "Password-encrypted backup of chats, contacts and settings, with restore and an in-app readable archive.",
   "mandatory": true,
-  "sizeBytes": 30268020,
-  "sha256": "6b73560b5bc2897d84e766da5741c632a70df267a43cac31eec86f773f2cef72"
+  "sizeBytes": 30321784,
+  "sha256": "a6a1b94f55be4beee3612f759be888cb71413d97f1ee062d51efb7ebde2949f6"
 }
