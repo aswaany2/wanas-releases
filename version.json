@@ -1,10 +1,10 @@
 {
-  "versionCode": 57,
-  "versionName": "0.7.35",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.35.apk",
-  "changelogAr": "التشفير التام للرسائل النصية الفردية بين الأجهزة المحدثة، مع رقم أمان للتحقق وتنبيه عند تغير المفتاح.",
-  "changelogEn": "End-to-end encryption for direct text messages between updated devices, with safety number and key-change warning.",
+  "versionCode": 58,
+  "versionName": "0.7.36",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.36.apk",
+  "changelogAr": "شاشة إنشاء مجموعة أهدأ بخانات أصغر وقائمة أعضاء واضحة وزر إنشاء ثابت.",
+  "changelogEn": "Calmer create-group screen with smaller fields, clear member list and sticky create button.",
   "mandatory": true,
-  "sizeBytes": 30585020,
-  "sha256": "b5889759087656a068face17f16d762629c77ee8e6f55cbc4f82386dc9eae261"
+  "sizeBytes": 30585888,
+  "sha256": "7b462904dcf164239ee8e19efb8a1059ce8b19a9c9698a890becb8e7208b12ac"
 }
