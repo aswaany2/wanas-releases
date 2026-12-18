@@ -1,10 +1,10 @@
 {
-  "versionCode": 64,
-  "versionName": "0.7.42",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.42.apk",
-  "changelogAr": "قائمة محادثة كاملة وحالة ومجتمعات وقنوات وفلاتر، وإصلاح صوت وفيديو المكالمات الجماعية وزر الإنهاء.",
-  "changelogEn": "Full chat menu, status, communities, channels, filters, and group-call media/end-button fixes.",
+  "versionCode": 65,
+  "versionName": "0.7.43",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.43.apk",
+  "changelogAr": "إصلاح مكالمة غرفة المجموعة وإضافة شخص لمكالمة فردية، وبلاطات رنين لكل مدعو.",
+  "changelogEn": "Fix group-room calls and adding a person to a 1:1 call, with ringing tiles per invitee.",
   "mandatory": true,
   "sizeBytes": 31054773,
-  "sha256": "0b03e002116ee057b2cdd2fb1f314d6b8151bee1df40edf01c9f91afa02edfb2"
+  "sha256": "c7885185406e9ac6b3ffca9c396c13d173b7d34f816559a297e1dcb163c35e21"
 }
