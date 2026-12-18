@@ -1,10 +1,10 @@
 {
-  "versionCode": 61,
-  "versionName": "0.7.39",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.39.apk",
-  "changelogAr": "إصلاح العودة للمكالمة المصغرة، إيقاف الرنين فور إنهاء المتصل قبل الرد، وتنزيل تلقائي للصور والملفات داخل المحادثة.",
-  "changelogEn": "Fix return to minimized call, stop ringing when caller cancels, and auto-download media in chat.",
+  "versionCode": 62,
+  "versionName": "0.7.40",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.40.apk",
+  "changelogAr": "ربط ونّس ويب بمسح رمز QR من الإعدادات، مثل واتساب ويب.",
+  "changelogEn": "Link Wanas Web by scanning a QR code from Settings, like WhatsApp Web.",
   "mandatory": true,
-  "sizeBytes": 30652468,
-  "sha256": "be261a3b5679dbe04810c9be39da0c35f17466bbcfa0a35914048b812815bf52"
+  "sizeBytes": 30881669,
+  "sha256": "603d06a0071a88c388a7f02a84116c56adbc0939736a30bcbd00c3859d390b61"
 }
