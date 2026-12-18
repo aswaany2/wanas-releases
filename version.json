@@ -1,10 +1,10 @@
 {
-  "versionCode": 66,
-  "versionName": "0.7.44",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.44.apk",
-  "changelogAr": "إصلاح تجمد المكالمة الجماعية وتهنيج اللمس، وزر الإنهاء يغلق فورًا.",
-  "changelogEn": "Fix group-call freeze and touch hang; end button closes immediately.",
+  "versionCode": 67,
+  "versionName": "0.7.45",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.45.apk",
+  "changelogAr": "إصلاح رد أطراف المكالمة الجماعية ومنع قفلها تلقائيًا أو تهنيجها.",
+  "changelogEn": "Fix group-call peer answers and prevent auto-close or freezing.",
   "mandatory": true,
   "sizeBytes": 31071157,
-  "sha256": "dfb9aedb81bb167e39563ca67df9e28dbdd496bcbc4da7dae8c97877c57be87e"
+  "sha256": "99393fe6ee86c178217734f6f2e4905c30f5a99e2aa3d42b21b19885f4e359d1"
 }
