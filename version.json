@@ -1,10 +1,10 @@
 {
-  "versionCode": 62,
-  "versionName": "0.7.40",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.40.apk",
-  "changelogAr": "ربط ونّس ويب بمسح رمز QR من الإعدادات، مثل واتساب ويب.",
-  "changelogEn": "Link Wanas Web by scanning a QR code from Settings, like WhatsApp Web.",
+  "versionCode": 64,
+  "versionName": "0.7.42",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.42.apk",
+  "changelogAr": "قائمة محادثة كاملة وحالة ومجتمعات وقنوات وفلاتر، وإصلاح صوت وفيديو المكالمات الجماعية وزر الإنهاء.",
+  "changelogEn": "Full chat menu, status, communities, channels, filters, and group-call media/end-button fixes.",
   "mandatory": true,
-  "sizeBytes": 30881669,
-  "sha256": "603d06a0071a88c388a7f02a84116c56adbc0939736a30bcbd00c3859d390b61"
+  "sizeBytes": 31054773,
+  "sha256": "0b03e002116ee057b2cdd2fb1f314d6b8151bee1df40edf01c9f91afa02edfb2"
 }
