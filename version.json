@@ -1,10 +1,10 @@
 {
-  "versionCode": 69,
-  "versionName": "0.7.47",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.47.apk",
-  "changelogAr": "إصلاح تهنيج نهاية المكالمة الجماعية؛ الشاشة تقفل فورًا.",
-  "changelogEn": "Fix freeze at group-call end; screen closes immediately.",
+  "versionCode": 70,
+  "versionName": "0.7.48",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.48.apk",
+  "changelogAr": "قوائم مختصرة بمزيد، وأيقونة حذف واضحة للرسائل والصور والمستندات.",
+  "changelogEn": "Compact menus with More, visible delete for messages, photos and documents.",
   "mandatory": true,
-  "sizeBytes": 31071157,
-  "sha256": "0a3797c454a0315c1c1247035ef9844f936f67df4b88803fd6e13edcf9b56caf"
+  "sizeBytes": 31092441,
+  "sha256": "783b0b4f307ac3dbeb27de66ec32690e7553587cd330406a9fbab12b01fa65f6"
 }
