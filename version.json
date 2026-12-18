@@ -1,10 +1,10 @@
 {
-  "versionCode": 60,
-  "versionName": "0.7.38",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.38.apk",
-  "changelogAr": "تصغير المكالمة والرجوع للبرنامج، مراسلة وإرسال ملف أثناء المكالمة، إضافة صديق لمكالمة جماعية، وتشخيص مخفي بالضغط على الإصدار.",
-  "changelogEn": "Minimize calls and return to the app, message/send files during a call, add friends to group calls, hidden diagnostics via version taps.",
+  "versionCode": 61,
+  "versionName": "0.7.39",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.39.apk",
+  "changelogAr": "إصلاح العودة للمكالمة المصغرة، إيقاف الرنين فور إنهاء المتصل قبل الرد، وتنزيل تلقائي للصور والملفات داخل المحادثة.",
+  "changelogEn": "Fix return to minimized call, stop ringing when caller cancels, and auto-download media in chat.",
   "mandatory": true,
-  "sizeBytes": 30631760,
-  "sha256": "bcf2b7ad315db5cd1c895d0c0334b589d53cd814ca7bdd205921f0263c5864bd"
+  "sizeBytes": 30652468,
+  "sha256": "be261a3b5679dbe04810c9be39da0c35f17466bbcfa0a35914048b812815bf52"
 }
