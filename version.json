@@ -1,10 +1,10 @@
 {
-  "versionCode": 58,
-  "versionName": "0.7.36",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.36.apk",
-  "changelogAr": "شاشة إنشاء مجموعة أهدأ بخانات أصغر وقائمة أعضاء واضحة وزر إنشاء ثابت.",
-  "changelogEn": "Calmer create-group screen with smaller fields, clear member list and sticky create button.",
+  "versionCode": 59,
+  "versionName": "0.7.37",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.37.apk",
+  "changelogAr": "علامات القراءة في قائمة المحادثات بقت مطابقة لداخل المحادثة: مرسلة، مسلّمة، مقروءة بالأزرق.",
+  "changelogEn": "Chat-list read ticks now match inside the chat: sent, delivered, read in blue.",
   "mandatory": true,
   "sizeBytes": 30585888,
-  "sha256": "7b462904dcf164239ee8e19efb8a1059ce8b19a9c9698a890becb8e7208b12ac"
+  "sha256": "7e07811b964115292bad977832320e49b5ef0800c3f88f953360c7c769dced0c"
 }
