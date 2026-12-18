@@ -1,10 +1,10 @@
 {
-  "versionCode": 59,
-  "versionName": "0.7.37",
-  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.37.apk",
-  "changelogAr": "علامات القراءة في قائمة المحادثات بقت مطابقة لداخل المحادثة: مرسلة، مسلّمة، مقروءة بالأزرق.",
-  "changelogEn": "Chat-list read ticks now match inside the chat: sent, delivered, read in blue.",
+  "versionCode": 60,
+  "versionName": "0.7.38",
+  "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.38.apk",
+  "changelogAr": "تصغير المكالمة والرجوع للبرنامج، مراسلة وإرسال ملف أثناء المكالمة، إضافة صديق لمكالمة جماعية، وتشخيص مخفي بالضغط على الإصدار.",
+  "changelogEn": "Minimize calls and return to the app, message/send files during a call, add friends to group calls, hidden diagnostics via version taps.",
   "mandatory": true,
-  "sizeBytes": 30585888,
-  "sha256": "7e07811b964115292bad977832320e49b5ef0800c3f88f953360c7c769dced0c"
+  "sizeBytes": 30631760,
+  "sha256": "bcf2b7ad315db5cd1c895d0c0334b589d53cd814ca7bdd205921f0263c5864bd"
 }
