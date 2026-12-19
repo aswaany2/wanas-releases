@@ -1,10 +1,10 @@
 {
- "versionCode": 72,
- "versionName": "0.7.50",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.50.apk",
- "changelogAr": "إنشاء الجروبات بقى من شاشة جديدة: الجروب بيبدأ بيك لوحدك والباقي بينضم بكود الدعوة. وإصلاحات أمان في المحادثات والجروبات، مع تحديث التصميم النوبي في الشاشات الرئيسية.",
- "changelogEn": "Groups are created from a new screen: a group starts with you and others join with the invite code. Chat and group security fixes, plus the Nubian design refresh across the main screens.",
+ "versionCode": 73,
+ "versionName": "0.7.51",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.51.apk",
+ "changelogAr": "شاشة الإعدادات بقت جديدة: خمس تبويبات بدل صفحة طويلة (الحساب، الخصوصية، المكالمات، البيانات، عن التطبيق)، وكل إعداد معاه زر «؟» يشرحه.",
+ "changelogEn": "New settings screen: five tabs instead of one long page (Account, Privacy, Calls, Data, About), and every setting has a \"?\" that explains it.",
  "mandatory": true,
- "sizeBytes": 31119981,
- "sha256": "0848ab487e92e9bac68762833bcbffe81220c06ce51c564ad7b2d29d04dda919"
+ "sizeBytes": 31166857,
+ "sha256": "f8478d3b1b10becb76c77d2d1052b00fc95decd0e62bb9cae5e9177f61f69713"
 }
