@@ -1,10 +1,10 @@
 {
- "versionCode": 71,
- "versionName": "0.7.49",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.49.apk",
- "changelogAr": "إصلاحات المكالمات الجماعية: المشارك اللي اتقطع بيظهر «انقطع الاتصال» بدل ما يفضل شكله موجود، المكالمة بتقفل لوحدها لما تفضل لوحدك، وإعادة محاولة كتابة حالة الانضمام لو فشلت. وكمان عناوين TURN إضافية بتشتغل على شبكات أكتر.",
- "changelogEn": "Group-call fixes: disconnected participants now show as disconnected instead of looking present, the call ends when you are left alone, and join-state writes retry on failure. Plus extra TURN endpoints that work on more networks.",
+ "versionCode": 72,
+ "versionName": "0.7.50",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.50.apk",
+ "changelogAr": "إنشاء الجروبات بقى من شاشة جديدة: الجروب بيبدأ بيك لوحدك والباقي بينضم بكود الدعوة. وإصلاحات أمان في المحادثات والجروبات، مع تحديث التصميم النوبي في الشاشات الرئيسية.",
+ "changelogEn": "Groups are created from a new screen: a group starts with you and others join with the invite code. Chat and group security fixes, plus the Nubian design refresh across the main screens.",
  "mandatory": true,
- "sizeBytes": 31093609,
- "sha256": "14181421f7779a21d7e13ae611858b1d5fdbdc6c8d060d52e881eaa9625fcd49"
+ "sizeBytes": 31119981,
+ "sha256": "0848ab487e92e9bac68762833bcbffe81220c06ce51c564ad7b2d29d04dda919"
 }
