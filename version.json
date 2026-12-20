@@ -1,10 +1,10 @@
 {
- "versionCode": 74,
- "versionName": "0.7.52",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.52.apk",
- "changelogAr": "إصلاح رسالة إنشاء رابط الدعوة: بقت توضّح سبب الفشل الحقيقي بدل رسالة عامة، ونص ما بعد إنشاء الجروب بقى يوصف اللي حاصل فعلًا.",
- "changelogEn": "Invite-link failures now show the real reason instead of a generic error, and the after-creation message describes what actually happened.",
+ "versionCode": 75,
+ "versionName": "0.7.53",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.53.apk",
+ "changelogAr": "رابط دعوة المجموعة بقى يشتغل: السبب كان في قواعد Firestore واتصلح. وكمان زر «حذف المجموعة» للمالك، ورابط «ربط ونّس ويب» بقى صح.",
+ "changelogEn": "Group invite links work now (the Firestore rules were rejecting every create). Adds an owner-only delete for the whole group, and fixes the Wanas Web link.",
  "mandatory": true,
- "sizeBytes": 31167497,
- "sha256": "e08b222d93f29756e329889445c4fc72dc01eae5a0713152c9ad7a19c0d6e8aa"
+ "sizeBytes": 31184897,
+ "sha256": "eecc0cfc87fb3fa3f51b9b0eb269c66618ed3286a3334eec859f67d4a8ab2a5f"
 }
