@@ -1,10 +1,10 @@
 {
- "versionCode": 73,
- "versionName": "0.7.51",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.51.apk",
- "changelogAr": "شاشة الإعدادات بقت جديدة: خمس تبويبات بدل صفحة طويلة (الحساب، الخصوصية، المكالمات، البيانات، عن التطبيق)، وكل إعداد معاه زر «؟» يشرحه.",
- "changelogEn": "New settings screen: five tabs instead of one long page (Account, Privacy, Calls, Data, About), and every setting has a \"?\" that explains it.",
+ "versionCode": 74,
+ "versionName": "0.7.52",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.52.apk",
+ "changelogAr": "إصلاح رسالة إنشاء رابط الدعوة: بقت توضّح سبب الفشل الحقيقي بدل رسالة عامة، ونص ما بعد إنشاء الجروب بقى يوصف اللي حاصل فعلًا.",
+ "changelogEn": "Invite-link failures now show the real reason instead of a generic error, and the after-creation message describes what actually happened.",
  "mandatory": true,
- "sizeBytes": 31166857,
- "sha256": "f8478d3b1b10becb76c77d2d1052b00fc95decd0e62bb9cae5e9177f61f69713"
+ "sizeBytes": 31167497,
+ "sha256": "e08b222d93f29756e329889445c4fc72dc01eae5a0713152c9ad7a19c0d6e8aa"
 }
