@@ -1,10 +1,10 @@
 {
- "versionCode": 78,
- "versionName": "0.7.56",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.56.apk",
- "changelogAr": "إصلاح ظهور جلسات ونّس ويب في الأجهزة المرتبطة.",
- "changelogEn": "Fix linked Wanas Web sessions not appearing.",
+ "versionCode": 79,
+ "versionName": "0.7.57",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.57.apk",
+ "changelogAr": "تقوية الأمان: مفتاح التوقيع خارج الكود، نسخة احتياطية مشفرة وقفل تطبيق أقوى، وحماية معاينة الروابط والمرفقات.",
+ "changelogEn": "Security hardening: signing key out of the code, stronger encrypted backup and app lock, safer link previews and attachments.",
  "mandatory": true,
  "sizeBytes": 31212849,
- "sha256": "c8edcb069609c8b368abed7199c18d7e59de32d195565c0d391e09553222116c"
+ "sha256": "fddd2680d5b9b0edfc98690e054df117584d6ac69ac96411c5726098c88a7543"
 }
