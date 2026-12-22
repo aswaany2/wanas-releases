@@ -1,10 +1,10 @@
 {
- "versionCode": 77,
- "versionName": "0.7.55",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.55.apk",
- "changelogAr": "أمان: إلغاء جلسات ونّس ويب من الإعدادات، إشعارات موثقة من الرسالة الحقيقية، وحماية بيانات المكالمات.",
- "changelogEn": "Security: revoke Wanas Web sessions in Settings, verified message notifications, protected call credentials.",
+ "versionCode": 78,
+ "versionName": "0.7.56",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.56.apk",
+ "changelogAr": "إصلاح ظهور جلسات ونّس ويب في الأجهزة المرتبطة.",
+ "changelogEn": "Fix linked Wanas Web sessions not appearing.",
  "mandatory": true,
- "sizeBytes": 31211661,
- "sha256": "a5b174671baef0ed960afc1b320427b7974a81bdd93c6eb6b381f89547321b9b"
+ "sizeBytes": 31212849,
+ "sha256": "c8edcb069609c8b368abed7199c18d7e59de32d195565c0d391e09553222116c"
 }
