@@ -1,10 +1,10 @@
 {
- "versionCode": 80,
- "versionName": "0.7.58",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.58.apk",
- "changelogAr": "جديد: تبويب «لحظة» — فيديوهات قصيرة علمية من قناة شباب أسوان داخل ونّس، مع إعجاب وحفظ ومشاركة، وتشغيل تلقائي على الواي فاي فقط حفاظًا على باقتك.",
- "changelogEn": "New: Lahza tab — short scientific videos from Shabab Aswan channel inside Wanas, with like, save and share. Autoplay on Wi-Fi only to protect your data.",
+ "versionCode": 81,
+ "versionName": "0.7.59",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.59.apk",
+ "changelogAr": "تبويب «لحظة»: صور غلاف للمقاطع قبل التشغيل، وإصلاح تداخل النصوص، وعرض الفيديو كاملًا دون قصّ.",
+ "changelogEn": "Lahza tab: clip cover images before playback, text overlap fix, full-frame video without cropping.",
  "mandatory": false,
  "sizeBytes": 33060035,
- "sha256": "6547145849cac6414ab1dd2e65bd19b1bcdba6efde7111c6e2190b145c4c1fba"
+ "sha256": "07181fc16670f7b0e125b6b09e5b97b6960925586c06da2c14500d19fdbb42bc"
 }
