@@ -1,10 +1,10 @@
 {
- "versionCode": 83,
- "versionName": "0.7.61",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.61.apk",
- "changelogAr": "إصلاح «جديد القناة» في تبويب لحظة: آخر فيديوهات قناة شباب أسوان تظهر الآن تلقائيًا في أول التبويب.",
- "changelogEn": "Fix: latest Shabab Aswan channel videos now appear automatically at the top of the Lahza tab.",
+ "versionCode": 84,
+ "versionName": "0.7.62",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.62.apk",
+ "changelogAr": "إصلاح ظهور «جديد القناة» في تبويب لحظة: آخر فيديوهات قناة شباب أسوان تظهر الآن في أول التبويب فور وصولها.",
+ "changelogEn": "Fix: latest Shabab Aswan channel videos now appear at the top of the Lahza tab as soon as they load.",
  "mandatory": false,
  "sizeBytes": 33060611,
- "sha256": "ed6df9ddccdb8dc4e58a197c4762e5e9867d360c4d52453afad4331bf8802ce3"
+ "sha256": "533ce93226f54980bed1a24fb93d1ae8bf2f86cc0687f1c1ca83e35c7093a9b7"
 }
