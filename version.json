@@ -1,10 +1,10 @@
 {
- "versionCode": 79,
- "versionName": "0.7.57",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.57.apk",
- "changelogAr": "تقوية الأمان: مفتاح التوقيع خارج الكود، نسخة احتياطية مشفرة وقفل تطبيق أقوى، وحماية معاينة الروابط والمرفقات.",
- "changelogEn": "Security hardening: signing key out of the code, stronger encrypted backup and app lock, safer link previews and attachments.",
- "mandatory": true,
- "sizeBytes": 31212849,
- "sha256": "fddd2680d5b9b0edfc98690e054df117584d6ac69ac96411c5726098c88a7543"
+ "versionCode": 80,
+ "versionName": "0.7.58",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.58.apk",
+ "changelogAr": "جديد: تبويب «لحظة» — فيديوهات قصيرة علمية من قناة شباب أسوان داخل ونّس، مع إعجاب وحفظ ومشاركة، وتشغيل تلقائي على الواي فاي فقط حفاظًا على باقتك.",
+ "changelogEn": "New: Lahza tab — short scientific videos from Shabab Aswan channel inside Wanas, with like, save and share. Autoplay on Wi-Fi only to protect your data.",
+ "mandatory": false,
+ "sizeBytes": 33060035,
+ "sha256": "6547145849cac6414ab1dd2e65bd19b1bcdba6efde7111c6e2190b145c4c1fba"
 }
