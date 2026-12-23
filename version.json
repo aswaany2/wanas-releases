@@ -1,10 +1,10 @@
 {
- "versionCode": 81,
- "versionName": "0.7.59",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.59.apk",
- "changelogAr": "تبويب «لحظة»: صور غلاف للمقاطع قبل التشغيل، وإصلاح تداخل النصوص، وعرض الفيديو كاملًا دون قصّ.",
- "changelogEn": "Lahza tab: clip cover images before playback, text overlap fix, full-frame video without cropping.",
+ "versionCode": 82,
+ "versionName": "0.7.60",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.60.apk",
+ "changelogAr": "تبويب «لحظة»: جديد قناة شباب أسوان يصلك تلقائيًا، آخر فيديوهات القناة بصورها وعناوينها، والمشاهدة على يوتيوب تتحسب للقناة.",
+ "changelogEn": "Lahza tab: latest Shabab Aswan channel videos arrive automatically; watching on YouTube counts for the channel.",
  "mandatory": false,
- "sizeBytes": 33060035,
- "sha256": "07181fc16670f7b0e125b6b09e5b97b6960925586c06da2c14500d19fdbb42bc"
+ "sizeBytes": 33060611,
+ "sha256": "bce7cf639ec7f837409534bd293526f8cf3e18d067c5ad1fa1443bf576efb483"
 }
