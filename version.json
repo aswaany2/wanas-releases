@@ -1,10 +1,10 @@
 {
- "versionCode": 86,
- "versionName": "0.7.64",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.64.apk",
- "changelogAr": "إصلاح شاشة المكالمة: صورة واسم الطرف الآخر أعلى الشاشة بعيدًا عن أزرار التحكم، من غير تكرار للاسم.",
- "changelogEn": "Call screen fix: peer photo and name sit above the controls, no duplicate name.",
+ "versionCode": 87,
+ "versionName": "0.7.65",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.65.apk",
+ "changelogAr": "تنظيف فقاعات الرسائل: سهم الخيارات أصغر وشفاف ولا يغطي الكلام، والدبوس يظهر على الرسالة المثبتة فقط.",
+ "changelogEn": "Cleaner message bubbles: smaller translucent options arrow that never covers text, pin shown only on the pinned message.",
  "mandatory": false,
  "sizeBytes": 31212849,
- "sha256": "fed98f53007d70b836b9db96b35be8c6977868ccc10da237a063335e312f2a8c"
+ "sha256": "eec6deaf795dc614de96eabec60715579938f88550c570d6ed0dd48e901eb596"
 }
