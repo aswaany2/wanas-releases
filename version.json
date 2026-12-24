@@ -1,10 +1,10 @@
 {
- "versionCode": 85,
- "versionName": "0.7.63",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.63.apk",
- "changelogAr": "رجع ونّس لأصله: أُزيل تبويب «لحظة» بالكامل، والتطبيق أخف وأبسط بأربع تبويبات.",
- "changelogEn": "Wanas is back to its original four tabs; the Lahza tab was removed and the app is lighter.",
+ "versionCode": 86,
+ "versionName": "0.7.64",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.64.apk",
+ "changelogAr": "إصلاح شاشة المكالمة: صورة واسم الطرف الآخر أعلى الشاشة بعيدًا عن أزرار التحكم، من غير تكرار للاسم.",
+ "changelogEn": "Call screen fix: peer photo and name sit above the controls, no duplicate name.",
  "mandatory": false,
  "sizeBytes": 31212849,
- "sha256": "f57608871cd9594fc072d4b4245bfdd1b1728c043473724abf08751872e772d5"
+ "sha256": "fed98f53007d70b836b9db96b35be8c6977868ccc10da237a063335e312f2a8c"
 }
