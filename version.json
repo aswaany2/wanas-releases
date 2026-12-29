@@ -1,10 +1,10 @@
 {
- "versionCode": 88,
- "versionName": "0.7.66",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.66.apk",
- "changelogAr": "إصلاح المكالمة الجماعية: عند إضافة صديق ثالث لمكالمة فيديو فردية كانت كل الشاشات تسودّ لأن الكاميرا والميكروفون ظلا محجوزين من المكالمة السابقة. الآن تُحرَّر الأجهزة قبل بدء الجماعية وتُعاد محاولة تشغيل الكاميرا تلقائيًا لو تأخرت.",
- "changelogEn": "Group-call fix: adding a third person to a 1-to-1 video call turned every tile black because the camera/microphone stayed held by the previous call. Devices are now released before the group call starts, and camera capture retries automatically if it is slow to start.",
+ "versionCode": 89,
+ "versionName": "0.7.67",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.67.apk",
+ "changelogAr": "إصلاح قفل/تهنيج المكالمة الجماعية بعد 5-10 ثوانٍ: كان التطبيق يعيد تطبيق نفس عرض/رد الاتصال كل 4 ثوانٍ فيهدم الاتصال ويبنيه من جديد فلا يستقر، وكانت عمليات ثقيلة تحجز واجهة المكالمة. الآن لا يُعاد تطبيق اتصال تم، والعمل الثقيل بعيد عن الواجهة، ولو قفل التطبيق يظهر سبب القفل في تقرير عند الفتح التالي.",
+ "changelogEn": "Group-call freeze/exit fix (5-10s after joining): the same offer/answer was re-applied every 4 seconds, tearing down and rebuilding each pair so it never settled, and heavy native work blocked the call UI. Applied SDP is no longer re-applied, heavy work moved off the UI thread, and an exit-reason report now appears on next launch if the app is killed.",
  "mandatory": false,
  "sizeBytes": 31212849,
- "sha256": "fdf872f1b85fd28a796fdced1c307e43b6070f4e3c6734acaa047478436fadf8"
+ "sha256": "8bf6416a5f48568f0cbc4b030b94d5fe744a48ac6462405a3b331b764678fc94"
 }
