@@ -1,10 +1,10 @@
 {
- "versionCode": 89,
- "versionName": "0.7.67",
- "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.67.apk",
- "changelogAr": "إصلاح قفل/تهنيج المكالمة الجماعية بعد 5-10 ثوانٍ: كان التطبيق يعيد تطبيق نفس عرض/رد الاتصال كل 4 ثوانٍ فيهدم الاتصال ويبنيه من جديد فلا يستقر، وكانت عمليات ثقيلة تحجز واجهة المكالمة. الآن لا يُعاد تطبيق اتصال تم، والعمل الثقيل بعيد عن الواجهة، ولو قفل التطبيق يظهر سبب القفل في تقرير عند الفتح التالي.",
- "changelogEn": "Group-call freeze/exit fix (5-10s after joining): the same offer/answer was re-applied every 4 seconds, tearing down and rebuilding each pair so it never settled, and heavy native work blocked the call UI. Applied SDP is no longer re-applied, heavy work moved off the UI thread, and an exit-reason report now appears on next launch if the app is killed.",
+ "versionCode": 90,
+ "versionName": "0.7.68",
+ "apkUrl": "https://raw.githubusercontent.com/aswaany2/wanas-releases/main/wanas-0.7.68.apk",
+ "changelogAr": "إصلاح قفل/تهنيج المكالمة الجماعية بعد 5-10 ثوانٍ: لا يُعاد تطبيق نفس عرض/رد الاتصال كل 4 ثوانٍ فيهدم الاتصال، والمكالمة الجماعية تنتظر تحرير الكاميرا والميكروفون من المكالمة السابقة قبل البدء، والعمل الثقيل بعيد عن الواجهة فلا تعلّق الأزرار، ولو قفل التطبيق يظهر سبب القفل في تقرير عند الفتح التالي.",
+ "changelogEn": "Group-call freeze/exit fix (5-10s after joining): applied offer/answer is no longer re-applied every 4 seconds tearing pairs down, a group call now waits for the previous call to release camera/microphone before starting, heavy native work moved off the UI thread, and an exit-reason report appears on next launch if the app is killed.",
  "mandatory": false,
  "sizeBytes": 31212849,
- "sha256": "8bf6416a5f48568f0cbc4b030b94d5fe744a48ac6462405a3b331b764678fc94"
+ "sha256": "1dfc4abd7fb6ea52e530c9b8d2b02554beffb940e7c3a540ebf91d557924a649"
 }
